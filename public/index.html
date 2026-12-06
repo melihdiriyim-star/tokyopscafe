@@ -84,7 +84,7 @@ html{scroll-behavior:smooth}
 .tps-logo-beat{animation:tpsBeat 3.2s 1.8s ease-in-out infinite;transform-origin:50% 60%}
 .tps-logo{filter:drop-shadow(0 26px 30px rgba(0,0,0,.7)) drop-shadow(0 0 26px rgba(255,43,43,.45));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .tps-logo-stage:hover .tps-logo{transform:scale(1.1) rotate(-6deg)}
-.tps-shine{background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.85) 48%,transparent 60%);background-size:250% 100%;background-repeat:no-repeat;-webkit-mask-image:url(images/tokyo-logo.webp);mask-image:url(images/tokyo-logo.webp);-webkit-mask-size:100% 100%;mask-size:100% 100%;mix-blend-mode:screen;animation:tpsShine 3.2s 1.8s ease-in-out infinite;pointer-events:none}
+.tps-shine{background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.85) 48%,transparent 60%);background-size:250% 100%;background-repeat:no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%;mix-blend-mode:screen;animation:tpsShine 3.2s 1.8s ease-in-out infinite;pointer-events:none}
 @keyframes tpsShine{0%,55%{background-position:150% 0}85%,100%{background-position:-60% 0}}
 @keyframes tpsWave{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.55);opacity:0}}
 .tps-wave{animation:tpsWave 3.2s 1.8s cubic-bezier(.2,.7,.2,1) infinite;opacity:0}
@@ -165,7 +165,7 @@ html{scroll-behavior:smooth}
 <div style="max-width: 1240px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#top" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF">
 <img src="images/tokyo-logo.webp" alt="Tokyo PlayStation Cafe logosu" class="tps-navlogo" style="width: 56px; height: auto; display: block">
-<span style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 18px; letter-spacing: .04em">TOKYO PS CAFE</span>
+<span data-k="site.nameUpper" style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 18px; letter-spacing: .04em">TOKYO PS CAFE</span>
 </a>
 <nav class="tps-nav" aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
 <a href="#kiralama">PS5 Kiralama</a>
@@ -177,7 +177,7 @@ html{scroll-behavior:smooth}
 <a href="#iletisim">İletişim</a>
 <a href="#konum">Konum</a>
 </nav>
-<a class="tps-btn tps-wa" href="https://wa.me/905333557657?text=Merhaba%2C%20Tokyo%20PS%20Cafe%27de%20rezervasyon%20yapmak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile rezervasyon yap" style="padding: 12px 20px; border-radius: 999px; background: #25D366; color: #07070C; font-weight: 700; font-size: 15px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center; gap: 8px">
+<a data-href="wa" class="tps-btn tps-wa" href="https://wa.me/905333557657?text=Merhaba%2C%20Tokyo%20PS%20Cafe%27de%20rezervasyon%20yapmak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile rezervasyon yap" style="padding: 12px 20px; border-radius: 999px; background: #25D366; color: #07070C; font-weight: 700; font-size: 15px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center; gap: 8px">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-1.9-1.9l.8-1-1-2z"></path></svg>
 Rezervasyon</a>
 </div>
@@ -201,59 +201,23 @@ Rezervasyon</a>
 <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
 <div class="tps-rise" style="display: flex; align-items: center; gap: 10px; padding: 8px 16px; border: 1px solid rgba(91,130,255,.5); border-radius: 999px; font-size: 14px; font-weight: 600; color: #5B82FF; letter-spacing: .08em">
 <span class="tps-blink" style="width: 8px; height: 8px; border-radius: 50%; background: #5B82FF"></span>
-HER GÜN 12:00 – 03:00 · ÇEKMEKÖY
+<span data-k="hero.badge">HER GÜN 12:00 – 03:00 · ÇEKMEKÖY</span>
 </div>
-<h1 class="tps-rise-2" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(40px, 6.6vw, 90px); line-height: .95; letter-spacing: -.02em; color: #5b82ff"><span style="display: block; color: rgb(255, 255, 255)">TOKYO</span><span style="display: block; margin: 6px 0 8px; font-size: .42em; letter-spacing: .18em; line-height: 1.1; color: rgb(255, 255, 255)">SİMÜLASYON</span><span class="tps-flicker" style="display: block; color: rgb(255, 43, 43)">PS CAFE</span></h1>
-<p class="tps-rise-3" style="margin: 0; max-width: 620px; font-size: clamp(18px, 2vw, 22px); line-height: 1.55; color: #C9C9D6">Kafede oyna, simülasyonda yarış ya da PlayStation 5'i evine götür. Diğer kafelerden farkımız: PS5 kiralama hizmeti.</p>
+<h1 class="tps-rise-2" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(40px, 6.6vw, 90px); line-height: .95; letter-spacing: -.02em; color: #5b82ff"><span data-k="hero.line1" style="display: block; color: rgb(255, 255, 255)">TOKYO</span><span style="display: block; margin: 6px 0 8px; font-size: .42em; letter-spacing: .18em; line-height: 1.1; color: rgb(255, 255, 255)" data-k="hero.line2">SİMÜLASYON</span><span class="tps-flicker" data-k="hero.line3" style="display: block; color: rgb(255, 43, 43)">PS CAFE</span></h1>
+<p class="tps-rise-3" data-k="hero.subtitle" style="margin: 0; max-width: 620px; font-size: clamp(18px, 2vw, 22px); line-height: 1.55; color: #C9C9D6">Kafede oyna, simülasyonda yarış ya da PlayStation 5'i evine götür. Diğer kafelerden farkımız: PS5 kiralama hizmeti.</p>
 <div class="tps-rise-4" style="display: flex; flex-wrap: wrap; gap: 14px">
-<a class="tps-btn tps-pulse" href="#kiralama" style="padding: 18px 30px; border-radius: 14px; background: #FF2B2B; color: #07070C; font-weight: 700; font-size: 17px">PS5 Kirala</a>
-<a class="tps-btn" href="#alanlar" style="padding: 18px 30px; border-radius: 14px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 17px">Alanları keşfet</a>
-<a class="tps-btn tps-menu-btn" href="menu.html" style="display: flex; align-items: center; gap: 10px; padding: 18px 30px; border-radius: 14px; background: #5B82FF; color: #07070C; font-weight: 700; font-size: 17px">
+<a class="tps-btn tps-pulse" data-section="kiralama" href="#kiralama" style="padding: 18px 30px; border-radius: 14px; background: #FF2B2B; color: #07070C; font-weight: 700; font-size: 17px">PS5 Kirala</a>
+<a class="tps-btn" data-section="alanlar" href="#alanlar" style="padding: 18px 30px; border-radius: 14px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 17px">Alanları keşfet</a>
+<a class="tps-btn tps-menu-btn" data-section="menu" href="menu.html" style="display: flex; align-items: center; gap: 10px; padding: 18px 30px; border-radius: 14px; background: #5B82FF; color: #07070C; font-weight: 700; font-size: 17px">
 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
 Menü</a>
 </div>
-<div class="tps-rise-4" style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 28px">
-<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 34px; color: #FFFFFF">65"</div><div style="font-size: 14px; color: #A3A3B5">VIP Loca TV</div></div>
-<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 34px; color: #FFFFFF">55"</div><div style="font-size: 14px; color: #A3A3B5">Standart Masa TV</div></div>
-<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 34px; color: #FFFFFF">180<span style="font-size: 20px">Hz</span></div><div style="font-size: 14px; color: #A3A3B5">34" simülasyon monitörü</div></div>
-<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 34px; color: #FFFFFF">Moza R3</div><div style="font-size: 14px; color: #A3A3B5">Direksiyon seti</div></div>
-</div>
+<div class="tps-rise-4" style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 28px" data-list="heroStats"></div>
 </div>
 <div class="tps-rise-3" style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
 <div style="position: relative; width: 100%; max-width: 540px; aspect-ratio: 1 / 1.22">
-<div role="list" aria-label="Oyunlarımız: FC 27, GTA VI, PES 2021, Assetto Corsa, ETS 2" style="position: absolute; left: 0; right: 0; top: 4%; height: 44%; perspective: 900px">
-<div class="tps-ring" style="position: absolute; inset: 0; transform-style: preserve-3d">
-<div class="tps-game" role="listitem" style="position: absolute; left: 50%; top: 50%; width: 128px; height: 176px; margin: -88px 0 0 -64px; border-radius: 20px; background: #14532D; border: 2px solid #4ADE80; box-shadow: 0 0 30px -6px #4ADE80, inset 0 0 40px rgba(0,0,0,.45); transform: rotateY(0deg) translateZ(200px); display: flex; flex-direction: column; justify-content: space-between; padding: 16px; box-sizing: border-box; backface-visibility: hidden">
-<img class="tps-cover" src="images/oyunlar/fc27.jpg" alt="" onerror="this.remove()">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 10px; font-weight: 800; letter-spacing: .16em; color: #4ADE80">FUTBOL</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#4ADE80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7l4 3-1.5 4.5h-5L8 10z"></path></svg></div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 28px; line-height: 1.02; color: #FFFFFF; text-shadow: 0 0 18px #4ADE80">FC 27</div>
-<div style="height: 4px; border-radius: 2px; background: #4ADE80"></div>
-</div>
-<div class="tps-game" role="listitem" style="position: absolute; left: 50%; top: 50%; width: 128px; height: 176px; margin: -88px 0 0 -64px; border-radius: 20px; background: #4A0D3A; border: 2px solid #F472B6; box-shadow: 0 0 30px -6px #F472B6, inset 0 0 40px rgba(0,0,0,.45); transform: rotateY(72deg) translateZ(200px); display: flex; flex-direction: column; justify-content: space-between; padding: 16px; box-sizing: border-box; backface-visibility: hidden">
-<img class="tps-cover" src="images/oyunlar/gta6.jpg" alt="" onerror="this.remove()">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 10px; font-weight: 800; letter-spacing: .16em; color: #F472B6">AKSİYON</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg></div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 28px; line-height: 1.02; color: #FFFFFF; text-shadow: 0 0 18px #F472B6">GTA VI</div>
-<div style="height: 4px; border-radius: 2px; background: #F472B6"></div>
-</div>
-<div class="tps-game" role="listitem" style="position: absolute; left: 50%; top: 50%; width: 128px; height: 176px; margin: -88px 0 0 -64px; border-radius: 20px; background: #0B2A6B; border: 2px solid #60A5FA; box-shadow: 0 0 30px -6px #60A5FA, inset 0 0 40px rgba(0,0,0,.45); transform: rotateY(144deg) translateZ(200px); display: flex; flex-direction: column; justify-content: space-between; padding: 16px; box-sizing: border-box; backface-visibility: hidden">
-<img class="tps-cover" src="images/oyunlar/pes2021.jpg" alt="" onerror="this.remove()">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 10px; font-weight: 800; letter-spacing: .16em; color: #60A5FA">FUTBOL</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7l4 3-1.5 4.5h-5L8 10z"></path></svg></div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 28px; line-height: 1.02; color: #FFFFFF; text-shadow: 0 0 18px #60A5FA">PES 2021</div>
-<div style="height: 4px; border-radius: 2px; background: #60A5FA"></div>
-</div>
-<div class="tps-game" role="listitem" style="position: absolute; left: 50%; top: 50%; width: 128px; height: 176px; margin: -88px 0 0 -64px; border-radius: 20px; background: #4A1A05; border: 2px solid #FB923C; box-shadow: 0 0 30px -6px #FB923C, inset 0 0 40px rgba(0,0,0,.45); transform: rotateY(216deg) translateZ(200px); display: flex; flex-direction: column; justify-content: space-between; padding: 16px; box-sizing: border-box; backface-visibility: hidden">
-<img class="tps-cover" src="images/oyunlar/assetto-corsa.jpg" alt="" onerror="this.remove()">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 10px; font-weight: 800; letter-spacing: .16em; color: #FB923C">YARIŞ SİM</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="2.5"></circle><path d="M3.5 10h6M14.5 10h6M12 14.5V21"></path></svg></div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 17px; line-height: 1.02; color: #FFFFFF; text-shadow: 0 0 18px #FB923C">ASSETTO CORSA</div>
-<div style="height: 4px; border-radius: 2px; background: #FB923C"></div>
-</div>
-<div class="tps-game" role="listitem" style="position: absolute; left: 50%; top: 50%; width: 128px; height: 176px; margin: -88px 0 0 -64px; border-radius: 20px; background: #3F3305; border: 2px solid #FACC15; box-shadow: 0 0 30px -6px #FACC15, inset 0 0 40px rgba(0,0,0,.45); transform: rotateY(288deg) translateZ(200px); display: flex; flex-direction: column; justify-content: space-between; padding: 16px; box-sizing: border-box; backface-visibility: hidden">
-<img class="tps-cover" src="images/oyunlar/ets2.jpg" alt="" onerror="this.remove()">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 10px; font-weight: 800; letter-spacing: .16em; color: #FACC15">TIR SİM</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FACC15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 10h5l3 3v3h-8z"></path><circle cx="6" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg></div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 28px; line-height: 1.02; color: #FFFFFF; text-shadow: 0 0 18px #FACC15">ETS 2</div>
-<div style="height: 4px; border-radius: 2px; background: #FACC15"></div>
-</div>
-</div>
+<div role="list" data-aria="games" aria-label="Oyunlarımız" style="position: absolute; left: 0; right: 0; top: 4%; height: 44%; perspective: 900px">
+<div class="tps-ring" style="position: absolute; inset: 0; transform-style: preserve-3d" data-list="games"></div>
 </div>
 <div style="position: absolute; left: 0; right: 0; top: 0; display: flex; justify-content: center; z-index: 3"><span class="tps-games-label" style="padding: 6px 14px; border-radius: 999px; background: rgba(7,7,12,.8); border: 1px solid rgba(255,255,255,.15); font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #FFFFFF">OYUNLARIMIZ</span></div>
 <div class="tps-logo-stage" style="position: absolute; left: 14%; right: 14%; bottom: -2%; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center">
@@ -268,7 +232,7 @@ Menü</a>
 <div class="tps-logo-in" style="position: relative; width: 92%">
 <div class="tps-logo-beat" style="position: relative">
 <img class="tps-logo" src="images/tokyo-logo.webp" alt="Tokyo PlayStation Cafe" style="width: 100%; height: auto; display: block">
-<div aria-hidden="true" class="tps-shine" style="position: absolute; inset: 0"></div>
+<div aria-hidden="true" class="tps-shine" style="position: absolute; inset: 0; -webkit-mask-image: url(images/tokyo-logo.webp); mask-image: url(images/tokyo-logo.webp)"></div>
 </div>
 </div>
 </div>
@@ -284,7 +248,7 @@ Menü</a>
 </div>
 </div>
 
-<section id="kiralama" style="position: relative; padding: 140px 24px 120px">
+<section id="kiralama" data-section="kiralama" style="position: relative; padding: 140px 24px 120px">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <div style="font-size: 14px; font-weight: 700; letter-spacing: .14em; color: #5B82FF">FARKIMIZ</div>
@@ -297,7 +261,7 @@ Menü</a>
 </div>
 <div style="display: flex; gap: 16px; align-items: flex-start">
 <span style="flex: none; width: 44px; height: 44px; border-radius: 12px; background: rgba(91,130,255,.14); color: #5B82FF; font-family: Unbounded, sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">02</span>
-<div><div style="font-weight: 700; font-size: 17px; color: #FFFFFF">Teslim al</div><div style="font-size: 15px; color: #A3A3B5; margin-top: 4px">PS5 ve 2 kol, kontrol edilmiş ve hazır halde. 1 günlük kiralama 1.250 ₺.</div></div>
+<div><div style="font-weight: 700; font-size: 17px; color: #FFFFFF">Teslim al</div><div style="font-size: 15px; color: #A3A3B5; margin-top: 4px"><span data-k="rental.step2">PS5 ve 2 kol, kontrol edilmiş ve hazır halde. 1 günlük kiralama 1.250 ₺.</span></div></div>
 </div>
 <div style="display: flex; gap: 16px; align-items: flex-start">
 <span style="flex: none; width: 44px; height: 44px; border-radius: 12px; background: rgba(255,255,255,.14); color: #FFFFFF; font-family: Unbounded, sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">03</span>
@@ -306,24 +270,7 @@ Menü</a>
 </div>
 <div style="margin-top: 12px; padding: 24px; border-radius: 20px; border: 1px solid rgba(255,43,43,.4); background: rgba(255,43,43,.06); display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 14px; font-weight: 700; letter-spacing: .12em; color: #FF2B2B">KİRALAMA İÇİN GEREKENLER</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
-<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: #11111A; border: 1px solid rgba(255,255,255,.1)">
-<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF2B2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M20 6 9 17l-5-5"></path></svg>
-<div><div style="font-weight: 700; font-size: 15px; color: #FFFFFF">Depozito</div><div style="font-size: 13px; color: #A3A3B5; margin-top: 2px">Teslimde alınır, iadede geri verilir</div></div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: #11111A; border: 1px solid rgba(255,255,255,.1)">
-<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF2B2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M20 6 9 17l-5-5"></path></svg>
-<div><div style="font-weight: 700; font-size: 15px; color: #FFFFFF">Kimlik</div><div style="font-size: 13px; color: #A3A3B5; margin-top: 2px">Nüfus cüzdanı / kimlik kartı</div></div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: #11111A; border: 1px solid rgba(255,255,255,.1)">
-<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF2B2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M20 6 9 17l-5-5"></path></svg>
-<div><div style="font-weight: 700; font-size: 15px; color: #FFFFFF">Adli Sicil Kaydı</div><div style="font-size: 13px; color: #A3A3B5; margin-top: 2px">e-Devlet üzerinden alınabilir</div></div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: #11111A; border: 1px solid rgba(255,255,255,.1)">
-<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF2B2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M20 6 9 17l-5-5"></path></svg>
-<div><div style="font-weight: 700; font-size: 15px; color: #FFFFFF">İkametgah Belgesi</div><div style="font-size: 13px; color: #A3A3B5; margin-top: 2px">e-Devlet üzerinden alınabilir</div></div>
-</div>
-</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px" data-list="requirements"></div>
 </div>
 </div>
 
@@ -373,16 +320,16 @@ Menü</a>
 </div>
 <div class="tps-price-badge" style="position: relative; margin-top: -40px; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 26px 44px 24px; border-radius: 28px; background: #12060A; border: 2px solid #FF2B2B; box-shadow: 0 0 0 6px rgba(255,43,43,.12), 0 30px 80px -20px rgba(255,43,43,.7); overflow: hidden">
 <div aria-hidden="true" class="tps-price-sweep" style="position: absolute; inset: 0"></div>
-<div class="tps-price-tag" style="position: absolute; top: 14px; right: -34px; width: 140px; padding: 4px 0; background: #FF2B2B; color: #07070C; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-align: center; transform: rotate(35deg)">GÜNLÜK</div>
-<div style="position: relative; font-size: 13px; font-weight: 700; letter-spacing: .2em; color: #FFB8B8">PS5 + 2 KOL · 1 GÜN</div>
-<div class="tps-price-num" style="position: relative; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(56px, 8vw, 92px); line-height: 1; color: #FFFFFF; letter-spacing: -.02em">1.250<span style="font-size: .55em; color: #FF2B2B; margin-left: 6px">₺</span></div>
-<div style="position: relative; font-size: 14px; color: #C9C9D6">Depozito · Kimlik · Adli sicil · İkametgah</div>
+<div class="tps-price-tag" style="position: absolute; top: 14px; right: -34px; width: 140px; padding: 4px 0; background: #FF2B2B; color: #07070C; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-align: center; transform: rotate(35deg)" data-k="rental.tag">GÜNLÜK</div>
+<div style="position: relative; font-size: 13px; font-weight: 700; letter-spacing: .2em; color: #FFB8B8" data-k="rental.label">PS5 + 2 KOL · 1 GÜN</div>
+<div class="tps-price-num" style="position: relative; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(56px, 8vw, 92px); line-height: 1; color: #FFFFFF; letter-spacing: -.02em"><span data-k="rental.price">1.250</span><span style="font-size: .55em; color: #FF2B2B; margin-left: 6px">₺</span></div>
+<div style="position: relative; font-size: 14px; color: #C9C9D6" data-k="rental.badgeNote">Depozito · Kimlik · Adli sicil · İkametgah</div>
 </div>
 </div>
 </div>
 </section>
 
-<section id="alanlar" style="padding: 100px 24px; background: #0C0C14; border-top: 1px solid rgba(255,255,255,.06); border-bottom: 1px solid rgba(255,255,255,.06)">
+<section id="alanlar" data-section="alanlar" style="padding: 100px 24px; background: #0C0C14; border-top: 1px solid rgba(255,255,255,.06); border-bottom: 1px solid rgba(255,255,255,.06)">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 16px">
@@ -418,7 +365,7 @@ Menü</a>
 </div>
 </section>
 
-<section id="simulasyon" style="position: relative; overflow: hidden; padding: 140px 24px">
+<section id="simulasyon" data-section="simulasyon" style="position: relative; overflow: hidden; padding: 140px 24px">
 <div aria-hidden="true" style="position: absolute; left: 50%; top: 0; bottom: 0; width: 8px; margin-left: -4px; opacity: .25" class="tps-road"></div>
 <div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
@@ -464,73 +411,23 @@ Menü</a>
 </div>
 </section>
 
-<section id="galeri" style="padding: 120px 24px; overflow: hidden">
+<section id="galeri" data-section="galeri" style="padding: 120px 24px; overflow: hidden">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 14px; font-weight: 700; letter-spacing: .14em; color: #5B82FF">MEKÂNIMIZ</div>
 <h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(32px, 4.5vw, 56px); line-height: 1.05; color: #FFFFFF">İçeriden kareler.</h2>
 </div>
-<a class="tps-btn" href="https://www.instagram.com/tokyopscafe" style="display: flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 15px; min-height: 44px; box-sizing: border-box">
+<a data-href="instagram" class="tps-btn" href="https://www.instagram.com/tokyopscafe" style="display: flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 15px; min-height: 44px; box-sizing: border-box">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg>
 Instagram'da daha fazlası
 </a>
 </div>
-<div class="tps-bento-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 250px; grid-auto-flow: dense; gap: 18px">
-<figure class="tps-gal tps-bento tps-b-big" style="margin: 0; position: relative; overflow: hidden; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,255,255,.1); animation-delay: 0.05s">
-<img src="images/sim-salon.webp" alt="Simülasyon kokpitleri — Yan yana yarış, kavisli ekranlar" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block">
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(180deg, transparent, rgba(7,7,12,.92))">
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">Simülasyon Kokpitleri</div>
-<div style="font-size: 13px; color: #C9C9D6; margin-top: 4px">Yan yana yarış, kavisli ekranlar</div>
-</figcaption>
-</figure>
-<figure class="tps-gal tps-bento tps-b-tall" style="margin: 0; position: relative; overflow: hidden; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,255,255,.1); animation-delay: 0.13s">
-<img src="images/neon-pes.webp" alt="Neon salon — Maç keyfi pembe ışıkta" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block">
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(180deg, transparent, rgba(7,7,12,.92))">
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">Geniş Oyun Alanları</div>
-
-</figcaption>
-</figure>
-<figure class="tps-gal tps-bento tps-b-tall" style="margin: 0; position: relative; overflow: hidden; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,255,255,.1); animation-delay: 0.21s">
-<img src="images/vip-fc.webp" alt="Özel oda — Rahat geniş alanlar" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block">
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(180deg, transparent, rgba(7,7,12,.92))">
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">Geniş Oyun Alanları</div>
-
-</figcaption>
-</figure>
-<figure class="tps-gal tps-bento " style="margin: 0; position: relative; overflow: hidden; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,255,255,.1); animation-delay: 0.29s">
-<img src="images/kokpit-vites.webp" alt="Direksiyon ve H vites — Moza R3 + Thrustmaster H" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block">
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(180deg, transparent, rgba(7,7,12,.92))">
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">Direksiyon ve H vites</div>
-<div style="font-size: 13px; color: #C9C9D6; margin-top: 4px">Moza R3 + Thrustmaster TH8S</div>
-</figcaption>
-</figure>
-<figure class="tps-gal tps-bento " style="margin: 0; position: relative; overflow: hidden; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,255,255,.1); animation-delay: 0.37s">
-<img src="images/direksiyon.webp" alt="Yarış direksiyonu — Tüm kontroller elinin altında" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 50%; display: block">
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(180deg, transparent, rgba(7,7,12,.92))">
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">Yarış Direksiyonu</div>
-<div style="font-size: 13px; color: #C9C9D6; margin-top: 4px">Tüm kontroller elinin altında</div>
-</figcaption>
-</figure>
-<figure class="tps-gal tps-bento " style="margin: 0; position: relative; overflow: hidden; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,255,255,.1); animation-delay: 0.45s">
-<img src="images/oda-gta.webp" alt="VIP Loca — Rahat koltuklar, büyük ekran" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block">
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(180deg, transparent, rgba(7,7,12,.92))">
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">VIP Loca</div>
-<div style="font-size: 13px; color: #C9C9D6; margin-top: 4px">Rahat koltuklar, büyük ekran</div>
-</figcaption>
-</figure>
-<figure class="tps-gal tps-bento " style="margin: 0; position: relative; overflow: hidden; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,255,255,.1); animation-delay: 0.53s">
-<img src="images/moza.webp" alt="Moza R3 — Direct drive güç ünitesi" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block">
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(180deg, transparent, rgba(7,7,12,.92))">
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">Moza R3</div>
-<div style="font-size: 13px; color: #C9C9D6; margin-top: 4px">Direct drive güç ünitesi</div>
-</figcaption>
-</figure>
-</div>
+<div class="tps-bento-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 250px; grid-auto-flow: dense; gap: 18px" data-list="gallery"></div>
 </div>
 </section>
 
-<section id="yorumlar" style="padding: 110px 24px; position: relative; overflow: hidden">
+<section id="yorumlar" data-section="yorumlar" style="padding: 110px 24px; position: relative; overflow: hidden">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(50% 50% at 15% 30%, rgba(255,197,49,.08), transparent 70%)"></div>
 <div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px">
@@ -538,87 +435,28 @@ Instagram'da daha fazlası
 <div style="font-size: 14px; font-weight: 700; letter-spacing: .14em; color: #5B82FF">YORUMLAR</div>
 <h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(32px, 4.5vw, 56px); line-height: 1.05; color: #FFFFFF">Oyuncular ne diyor?</h2>
 </div>
-<a class="tps-btn tps-rating" href="https://maps.app.goo.gl/XfeuQNTBJv4WbmPd6" target="_blank" rel="noopener" aria-label="Google'da 5,0 puan, 28 yorum. Tüm yorumları gör" style="display: flex; align-items: center; gap: 18px; padding: 16px 24px; border-radius: 20px; background: #11111A; border: 1px solid rgba(255,197,49,.45); color: #FFFFFF">
-<span style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 44px; line-height: 1; color: #FFFFFF">5,0</span>
-<span style="display: flex; flex-direction: column; gap: 6px"><span class="tps-stars-row" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg></span><span style="font-size: 14px; color: #C9C9D6">Google'da 28 yorum · Tümünü gör</span></span>
+<a data-href="maps" class="tps-btn tps-rating" href="https://maps.app.goo.gl/XfeuQNTBJv4WbmPd6" target="_blank" rel="noopener" data-aria="rating" aria-label="Google yorumları" style="display: flex; align-items: center; gap: 18px; padding: 16px 24px; border-radius: 20px; background: #11111A; border: 1px solid rgba(255,197,49,.45); color: #FFFFFF">
+<span style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 44px; line-height: 1; color: #FFFFFF" data-k="reviews.rating">5,0</span>
+<span style="display: flex; flex-direction: column; gap: 6px"><span class="tps-stars-row" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg></span><span style="font-size: 14px; color: #C9C9D6">Google'da <span data-k="reviews.count">28</span> yorum · Tümünü gör</span></span>
 </a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<figure class="tps-rev tps-rev-1" style="margin: 0; position: relative; padding: 28px; border-radius: 24px; background: #11111A; border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 18px">
-<div aria-hidden="true" style="position: absolute; right: 22px; top: 6px; font-family: Unbounded, sans-serif; font-weight: 900; font-size: 80px; line-height: 1; color: rgba(255,43,43,.18)">“</div>
-<div role="img" aria-label="5 üzerinden 5 yıldız" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg></div>
-<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #EDEDF3; flex: 1">Ortam şahane, cihazlar ve kollar yepyeni. Bizim gibi arkadaşlarınızla keyifle oyun oynamak için harika bir yer; çalışanlar da çok güler yüzlü ve ilgili. Kesinlikle tekrar geleceğiz.</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px">
-<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #FF2B2B; color: #07070C; font-weight: 800; display: flex; align-items: center; justify-content: center">K</span>
-<span><span style="display: block; font-weight: 700; color: #FFFFFF">Kerim</span><span style="display: block; font-size: 13px; color: #A3A3B5">Google yorumu</span></span>
-</figcaption>
-</figure>
-<figure class="tps-rev tps-rev-2" style="margin: 0; position: relative; padding: 28px; border-radius: 24px; background: #11111A; border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 18px">
-<div aria-hidden="true" style="position: absolute; right: 22px; top: 6px; font-family: Unbounded, sans-serif; font-weight: 900; font-size: 80px; line-height: 1; color: rgba(255,43,43,.18)">“</div>
-<div role="img" aria-label="5 üzerinden 5 yıldız" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg></div>
-<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #EDEDF3; flex: 1">Gerçekten oynarken zevk aldığım yer diyebilirim. Müşterilere karşı güler yüzlü ve nazik olmaları gayet güzeldi. Her şey için teşekkür ederim.</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px">
-<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #FF2B2B; color: #07070C; font-weight: 800; display: flex; align-items: center; justify-content: center">M</span>
-<span><span style="display: block; font-weight: 700; color: #FFFFFF">Musa Y.</span><span style="display: block; font-size: 13px; color: #A3A3B5">Google yorumu</span></span>
-</figcaption>
-</figure>
-<figure class="tps-rev tps-rev-3" style="margin: 0; position: relative; padding: 28px; border-radius: 24px; background: #11111A; border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 18px">
-<div aria-hidden="true" style="position: absolute; right: 22px; top: 6px; font-family: Unbounded, sans-serif; font-weight: 900; font-size: 80px; line-height: 1; color: rgba(255,43,43,.18)">“</div>
-<div role="img" aria-label="5 üzerinden 5 yıldız" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFC531"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg></div>
-<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #EDEDF3; flex: 1">Güzel, kaliteli, temiz mekân.</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px">
-<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #FF2B2B; color: #07070C; font-weight: 800; display: flex; align-items: center; justify-content: center">O</span>
-<span><span style="display: block; font-weight: 700; color: #FFFFFF">Onurcan T.</span><span style="display: block; font-size: 13px; color: #A3A3B5">Google yorumu</span></span>
-</figcaption>
-</figure>
-</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px" data-list="reviews"></div>
 <div style="display: flex; justify-content: center">
-<a class="tps-btn" href="https://maps.app.goo.gl/XfeuQNTBJv4WbmPd6" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 15px; min-height: 48px; box-sizing: border-box">
+<a data-href="maps" class="tps-btn" href="https://maps.app.goo.gl/XfeuQNTBJv4WbmPd6" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 15px; min-height: 48px; box-sizing: border-box">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
 Sen de Google'da yorum yaz</a>
 </div>
 </div>
 </section>
 
-<section id="fiyatlar" style="padding: 100px 24px; background: #0C0C14; border-top: 1px solid rgba(255,255,255,.06)">
+<section id="fiyatlar" data-section="fiyatlar" style="padding: 100px 24px; background: #0C0C14; border-top: 1px solid rgba(255,255,255,.06)">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 14px; font-weight: 700; letter-spacing: .14em; color: #5B82FF">FİYATLAR</div>
 <h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(32px, 4.5vw, 56px); line-height: 1.05; color: #FFFFFF">Saatini seç, oyuna gir.</h2>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
-<div class="tps-card" style="padding: 30px; border-radius: 24px; background: #11111A; border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 12px">
-<div style="font-size: 15px; font-weight: 600; color: #A3A3B5">Standart Masa</div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 32px; color: #FFFFFF">250 ₺</div>
-<div style="font-size: 14px; color: #A3A3B5">1 saat · 2 kişi · PS5 + 55" TV</div>
-</div>
-<div class="tps-card" style="position: relative; padding: 30px; border-radius: 24px; background: #1A0909; border: 1px solid #FF2B2B; display: flex; flex-direction: column; gap: 12px">
-<div style="position: absolute; top: -13px; left: 30px; padding: 4px 12px; border-radius: 999px; background: #FF2B2B; color: #07070C; font-size: 12px; font-weight: 700">VIP</div>
-<div style="font-size: 15px; font-weight: 600; color: #FFB8B8">VIP Loca</div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 32px; color: #FFFFFF">350 ₺</div>
-<div style="font-size: 14px; color: #FFB8B8">1 saat · 2 kişi · PS5 + 65" TV</div>
-</div>
-<div class="tps-card tps-card-sim" style="padding: 30px; border-radius: 24px; background: #08170E; border: 1px solid #2ECC71; display: flex; flex-direction: column; gap: 12px">
-<div style="font-size: 15px; font-weight: 600; color: #A7F3C5">Simülasyon</div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 32px; color: #FFFFFF">250 ₺</div>
-<div style="font-size: 14px; color: #A7F3C5">1 saat · 1 kişi · Moza R3 + H vites + 34" 180Hz</div>
-</div>
-<div class="tps-card" style="padding: 30px; border-radius: 24px; background: #0A0F1E; border: 1px solid #5B82FF; display: flex; flex-direction: column; gap: 12px">
-<div style="font-size: 15px; font-weight: 600; color: #C2D0FF">PS5 Kiralama</div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 32px; color: #FFFFFF">1.250 ₺</div>
-<div style="font-size: 14px; color: #C2D0FF">1 gün · PS5 + 2 kol</div>
-</div>
-</div>
-<div class="tps-extra" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 22px 28px; border-radius: 22px; background: #11111A; border: 1px solid rgba(255,43,43,.45)">
-<div style="display: flex; align-items: center; gap: 16px">
-<span class="tps-extra-ico" style="flex: none; width: 56px; height: 56px; border-radius: 16px; background: rgba(255,43,43,.14); display: flex; align-items: center; justify-content: center">
-<svg width="34" height="24" viewBox="0 0 120 80" aria-hidden="true" fill="none" stroke="#FF2B2B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M30 14h60c14 0 22 10 26 28 4 18 0 30-10 30-8 0-12-8-18-16H32c-6 8-10 16-18 16-10 0-14-12-10-30C8 24 16 14 30 14z"/></svg>
-</span>
-<span style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF">Ek kol</span>
-</div>
-<div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 34px; line-height: 1; color: #FF2B2B">+75 ₺<span style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #C9C9D6; margin-left: 8px">/ kişi</span></div>
-<div style="font-size: 15px; color: #A3A3B5">Masa ve VIP Loca'da 3. kişiden itibaren</div>
-</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px" data-list="prices"></div>
+<div data-list="extra"></div>
 </div>
 </section>
 
@@ -628,33 +466,33 @@ Sen de Google'da yorum yaz</a>
 <h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(40px, 7vw, 96px); line-height: 1; color: #FFFFFF">Oyun <span class="tps-flicker" style="color: #FF2B2B">başlasın.</span></h2>
 <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #C9C9D6">Masa, VIP Loca ya da PS5 kiralama için bize yaz. Yerini ayıralım.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
-<a class="tps-btn tps-pulse" href="https://www.instagram.com/tokyopscafe" style="display: flex; align-items: center; gap: 10px; padding: 18px 28px; border-radius: 14px; background: #FF2B2B; color: #07070C; font-weight: 700; font-size: 17px">
+<a data-href="instagram" class="tps-btn tps-pulse" href="https://www.instagram.com/tokyopscafe" style="display: flex; align-items: center; gap: 10px; padding: 18px 28px; border-radius: 14px; background: #FF2B2B; color: #07070C; font-weight: 700; font-size: 17px">
 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg>
 @tokyopscafe
 </a>
-<a class="tps-btn" href="tel:+905333557657" style="display: flex; align-items: center; gap: 10px; padding: 18px 28px; border-radius: 14px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 17px">
+<a data-href="tel" class="tps-btn" href="tel:+905333557657" style="display: flex; align-items: center; gap: 10px; padding: 18px 28px; border-radius: 14px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 17px">
 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>
-0533 355 76 57
+<span data-k="contact.phoneDisplay">0533 355 76 57</span>
 </a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; width: 100%; margin-top: 40px; text-align: left">
 <div style="padding: 26px; border-radius: 20px; background: rgba(17,17,26,.8); border: 1px solid rgba(255,255,255,.1)">
 <div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; color: #5B82FF">ADRES</div>
-<div style="font-size: 16px; color: #FFFFFF; margin-top: 10px; line-height: 1.5">Aydınlar Mah. Adnan Kahveci Cad. No: 134A<br>Çekmeköy / İstanbul</div>
+<div style="font-size: 16px; color: #FFFFFF; margin-top: 10px; line-height: 1.5" data-html="addressLines">Aydınlar Mah. Adnan Kahveci Cad. No: 134A<br>Çekmeköy / İstanbul</div>
 </div>
 <div style="padding: 26px; border-radius: 20px; background: rgba(17,17,26,.8); border: 1px solid rgba(255,255,255,.1)">
 <div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; color: #5B82FF">ÇALIŞMA SAATLERİ</div>
-<div style="font-size: 16px; color: #FFFFFF; margin-top: 10px; line-height: 1.5">Her gün 12:00 – 03:00</div>
+<div style="font-size: 16px; color: #FFFFFF; margin-top: 10px; line-height: 1.5" data-k="contact.hours">Her gün 12:00 – 03:00</div>
 </div>
 <div style="padding: 26px; border-radius: 20px; background: rgba(17,17,26,.8); border: 1px solid rgba(255,255,255,.1)">
 <div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; color: #5B82FF">REZERVASYON</div>
-<div style="font-size: 16px; color: #FFFFFF; margin-top: 10px; line-height: 1.5"><a href="https://wa.me/905333557657?text=Merhaba%2C%20Tokyo%20PS%20Cafe%27de%20rezervasyon%20yapmak%20istiyorum." target="_blank" rel="noopener">WhatsApp ile yaz</a> veya Instagram DM</div>
+<div style="font-size: 16px; color: #FFFFFF; margin-top: 10px; line-height: 1.5"><a data-href="wa" href="https://wa.me/905333557657?text=Merhaba%2C%20Tokyo%20PS%20Cafe%27de%20rezervasyon%20yapmak%20istiyorum." target="_blank" rel="noopener">WhatsApp ile yaz</a> veya Instagram DM</div>
 </div>
 </div>
 </div>
 </section>
 
-<section id="konum" style="padding: 40px 24px 100px">
+<section id="konum" data-section="konum" style="padding: 40px 24px 100px">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 14px">
@@ -662,19 +500,19 @@ Sen de Google'da yorum yaz</a>
 <h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(30px, 4vw, 48px); line-height: 1.05; color: #FFFFFF">Bizi haritada bul.</h2>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a class="tps-btn" href="https://maps.app.goo.gl/XfeuQNTBJv4WbmPd6" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; background: #FF2B2B; color: #07070C; font-weight: 700; font-size: 15px; min-height: 48px; box-sizing: border-box">
+<a data-href="maps" class="tps-btn" href="https://maps.app.goo.gl/XfeuQNTBJv4WbmPd6" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; background: #FF2B2B; color: #07070C; font-weight: 700; font-size: 15px; min-height: 48px; box-sizing: border-box">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
 Google Maps'te aç</a>
-<a class="tps-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ayd%C4%B1nlar%20Mahallesi%20Adnan%20Kahveci%20Caddesi%20No%3A134A%20%C3%87ekmek%C3%B6y%20%C4%B0stanbul" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 15px; min-height: 48px; box-sizing: border-box">
+<a data-href="mapsDir" class="tps-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ayd%C4%B1nlar%20Mahallesi%20Adnan%20Kahveci%20Caddesi%20No%3A134A%20%C3%87ekmek%C3%B6y%20%C4%B0stanbul" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; font-weight: 600; font-size: 15px; min-height: 48px; box-sizing: border-box">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8z"></path></svg>
 Yol tarifi al</a>
 </div>
 </div>
 <div class="tps-map" style="position: relative; height: 440px; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: #0E0F16">
-<iframe title="Tokyo PS Cafe konumu - Google Maps" src="https://www.google.com/maps?q=Ayd%C4%B1nlar+Mah.+Adnan+Kahveci+Cad.+No:134A+%C3%87ekmek%C3%B6y+%C4%B0stanbul&amp;output=embed" width="100%" height="100%" style="border: 0; display: block; filter: invert(90%) hue-rotate(180deg) saturate(.8)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<iframe data-src="mapsEmbed" title="Tokyo PS Cafe konumu - Google Maps" src="https://www.google.com/maps?q=Ayd%C4%B1nlar+Mah.+Adnan+Kahveci+Cad.+No:134A+%C3%87ekmek%C3%B6y+%C4%B0stanbul&amp;output=embed" width="100%" height="100%" style="border: 0; display: block; filter: invert(90%) hue-rotate(180deg) saturate(.8)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 <div style="position: absolute; left: 24px; bottom: 24px; pointer-events: none; max-width: calc(100% - 48px); display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-radius: 18px; background: rgba(7,7,12,.88); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12)">
 <img src="images/tokyo-logo.webp" alt="" style="width: 52px; height: auto; flex: none">
-<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF">Tokyo PS Cafe</div><div style="font-size: 14px; color: #C9C9D6; margin-top: 4px; line-height: 1.45">Aydınlar Mah. Adnan Kahveci Cad. No: 134A, Çekmeköy / İstanbul</div></div>
+<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; color: #FFFFFF" data-k="site.name">Tokyo PS Cafe</div><div data-k="contact.addressFull" style="font-size: 14px; color: #C9C9D6; margin-top: 4px; line-height: 1.45">Aydınlar Mah. Adnan Kahveci Cad. No: 134A, Çekmeköy / İstanbul</div></div>
 </div>
 </div>
 </div>
@@ -682,40 +520,23 @@ Yol tarifi al</a>
 
 <footer style="border-top: 1px solid rgba(255,255,255,.08); padding: 28px 24px">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #A3A3B5">
-<span>© 2026 Tokyo PS Cafe</span>
+<span data-k="site.footer">© 2026 Tokyo PS Cafe</span>
 <span style="font-family: 'Noto Sans JP', sans-serif">東京 · 遊ぼう</span>
 </div>
 </footer>
 
 </div>
+<script type="application/json" id="zones-data" data-default="vip">[]</script>
 <script>
 (function(){
-  var data = {
-      std: {
-        photo: 'images/vip-fc.webp', photoPos: 'center 60%', tab: 'Standart Masa', jp: 'スタンダード', title: 'Standart Masa', color: '#5B82FF', glow: 'rgba(91,130,255,.28)',
-        size: '55"', screenLabel: '55 İNÇ TELEVİZYON', ratio: 55,
-        desc: 'Arkadaşlarınla rahat bir masa, PlayStation 5 ve 55" televizyon. Hızlı bir maç ya da uzun bir seri için ideal.',
-        specs: [{ k: 'Konsol', v: 'PlayStation 5' }, { k: 'Ekran', v: '55" TV' }, { k: 'Kişi', v: '2 kişi (+75 ₺/ek kol)' }, { k: 'Fiyat', v: '250 ₺ / saat' }]
-      },
-      vip: {
-        photo: 'images/oda-gta.webp', photoPos: 'center 62%', tab: 'VIP Loca', jp: 'ブイアイピー', title: 'VIP Loca', color: '#FF2B2B', glow: 'rgba(255,43,43,.32)',
-        size: '65"', screenLabel: '65 İNÇ TELEVİZYON', ratio: 65,
-        desc: 'Kendine ait özel bir alan. PlayStation 5 ve dev 65" televizyonla ekibinle baş başa oyna.',
-        specs: [{ k: 'Konsol', v: 'PlayStation 5' }, { k: 'Ekran', v: '65" TV' }, { k: 'Kişi', v: '2 kişi (+75 ₺/ek kol)' }, { k: 'Fiyat', v: '350 ₺ / saat' }]
-      },
-      sim: {
-        photo: 'images/sim-salon.webp', photoPos: 'center 50%', tab: 'Simülasyon', jp: 'シミュレーション', title: 'Yarış simülasyonu', color: '#FFFFFF', glow: 'rgba(255,255,255,.26)',
-        size: '180Hz', screenLabel: '34 İNÇ 180Hz MONİTÖR', ratio: 50,
-        desc: 'Moza R3 direksiyon seti, Thrustmaster H manuel vites ve 34" 180Hz monitörle gerçek bir kokpit deneyimi.',
-        specs: [{ k: 'Direksiyon', v: 'Moza R3' }, { k: 'Vites', v: 'Thrustmaster H' }, { k: 'Monitör', v: '34" 180Hz' }, { k: 'Kişi', v: '1 kişi' }, { k: 'Fiyat', v: '250 ₺ / saat' }]
-      }
-    };
-  var order = ['std','vip','sim'];
-  var zone = 'vip';
+  var data = {}, order = [];
+  JSON.parse(document.getElementById('zones-data').textContent).forEach(function(z){ data[z.id]=z; order.push(z.id); });
+  var zone = document.getElementById('zones-data').getAttribute('data-default') || order[0];
   var tabs = document.getElementById('zone-tabs');
   function el(id){ return document.getElementById(id); }
   function render(){
     var cur = data[zone];
+    if (!cur) { var sec = document.getElementById('alanlar'); if (sec) sec.style.display = 'none'; return; }
     tabs.innerHTML = '';
     order.forEach(function(id){
       var d = data[id], sel = id === zone;
@@ -731,7 +552,7 @@ Yol tarifi al</a>
     p.classList.remove('tps-zone-photo'); void p.offsetWidth; p.classList.add('tps-zone-photo');
     el('z-glow').style.background = 'radial-gradient(70% 60% at 50% 40%, ' + cur.glow + ', transparent 70%)';
     var w = cur.ratio + 22;
-    el('z-screen').style.cssText = 'width: ' + w + '%; aspect-ratio: ' + (zone === 'sim' ? '21 / 9' : '16 / 9') + '; border-radius: 14px; background: #07070C; border: 3px solid ' + cur.color + '; box-shadow: 0 0 40px ' + cur.glow + ', inset 0 0 60px ' + cur.glow + '; display: flex; align-items: center; justify-content: center; transition: width .5s cubic-bezier(.2,.7,.2,1), border-color .4s';
+    el('z-screen').style.cssText = 'width: ' + w + '%; aspect-ratio: ' + (cur.wide ? '21 / 9' : '16 / 9') + '; border-radius: 14px; background: #07070C; border: 3px solid ' + cur.color + '; box-shadow: 0 0 40px ' + cur.glow + ', inset 0 0 60px ' + cur.glow + '; display: flex; align-items: center; justify-content: center; transition: width .5s cubic-bezier(.2,.7,.2,1), border-color .4s';
     var sz = el('z-size'); sz.textContent = cur.size; sz.style.textShadow = '0 0 30px ' + cur.color;
     el('z-label').textContent = cur.screenLabel;
     var jp = el('z-jp'); jp.textContent = cur.jp; jp.style.color = cur.color;

@@ -1,0 +1,149 @@
+{
+  "site": {
+    "name": "Tokyo PS Cafe",
+    "logo": "images/tokyo-logo.webp",
+    "title": "Tokyo PS Cafe | Çekmeköy PlayStation ve yarış simülasyonu, PS5 kiralama",
+    "description": "Çekmeköy Tokyo PS Cafe: PS5 Standart Masa ve VIP Loca, Moza R3 yarış simülasyonu, günlük PS5 kiralama. Her gün 12:00–03:00. Aydınlar Mah. Adnan Kahveci Cad. No:134A.",
+    "footer": "© 2026 Tokyo PS Cafe"
+  },
+  "hero": {
+    "badge": "HER GÜN 12:00 – 03:00 · ÇEKMEKÖY",
+    "line1": "TOKYO",
+    "line2": "SİMÜLASYON",
+    "line3": "PS CAFE",
+    "subtitle": "Kafede oyna, simülasyonda yarış ya da PlayStation 5'i evine götür. Diğer kafelerden farkımız: PS5 kiralama hizmeti.",
+    "stats": [
+      { "value": "65\"", "label": "VIP Loca TV" },
+      { "value": "55\"", "label": "Standart Masa TV" },
+      { "value": "180Hz", "label": "34\" simülasyon monitörü" },
+      { "value": "Moza R3", "label": "Direksiyon seti" }
+    ]
+  },
+  "contact": {
+    "phone": "+905333557657",
+    "phoneDisplay": "0533 355 76 57",
+    "whatsapp": "905333557657",
+    "whatsappMessage": "Merhaba, Tokyo PS Cafe'de rezervasyon yapmak istiyorum.",
+    "instagram": "tokyopscafe",
+    "address": "Aydınlar Mah. Adnan Kahveci Cad. No: 134A",
+    "city": "Çekmeköy / İstanbul",
+    "hours": "Her gün 12:00 – 03:00",
+    "openingHours": "Mo-Su 12:00-03:00",
+    "mapsUrl": "https://maps.app.goo.gl/XfeuQNTBJv4WbmPd6",
+    "mapsQuery": "Aydınlar Mahallesi Adnan Kahveci Caddesi No:134A Çekmeköy İstanbul"
+  },
+  "sections": {
+    "kiralama": true,
+    "alanlar": true,
+    "simulasyon": true,
+    "galeri": true,
+    "yorumlar": true,
+    "fiyatlar": true,
+    "konum": true,
+    "menu": true
+  },
+  "games": [
+    { "name": "FC 27", "genre": "FUTBOL", "color": "#4ADE80", "icon": "ball", "cover": "images/oyunlar/fc27.jpg" },
+    { "name": "GTA VI", "genre": "AKSİYON", "color": "#F472B6", "icon": "star", "cover": "images/oyunlar/gta6.jpg" },
+    { "name": "PES 2021", "genre": "FUTBOL", "color": "#60A5FA", "icon": "ball", "cover": "images/oyunlar/pes2021.jpg" },
+    { "name": "ASSETTO CORSA", "genre": "YARIŞ SİM", "color": "#FB923C", "icon": "wheel", "cover": "images/oyunlar/assetto-corsa.jpg" },
+    { "name": "ETS 2", "genre": "TIR SİM", "color": "#FACC15", "icon": "truck", "cover": "images/oyunlar/ets2.jpg" }
+  ],
+  "rental": {
+    "price": "1.250",
+    "label": "PS5 + 2 KOL · 1 GÜN",
+    "tag": "GÜNLÜK",
+    "step2": "PS5 ve 2 kol, kontrol edilmiş ve hazır halde. 1 günlük kiralama 1.250 ₺.",
+    "badgeNote": "Depozito · Kimlik · Adli sicil · İkametgah",
+    "requirements": [
+      { "title": "Depozito", "note": "Teslimde alınır, iadede geri verilir" },
+      { "title": "Kimlik", "note": "Nüfus cüzdanı / kimlik kartı" },
+      { "title": "Adli Sicil Kaydı", "note": "e-Devlet üzerinden alınabilir" },
+      { "title": "İkametgah Belgesi", "note": "e-Devlet üzerinden alınabilir" }
+    ]
+  },
+  "zones": [
+    {
+      "id": "std", "tab": "Standart Masa", "title": "Standart Masa", "jp": "スタンダード", "color": "#5B82FF", "glow": "rgba(91,130,255,.28)",
+      "size": "55\"", "screenLabel": "55 İNÇ TELEVİZYON", "ratio": 55, "wide": false,
+      "photo": "images/vip-fc.webp", "photoPos": "center 60%",
+      "desc": "Arkadaşlarınla rahat bir masa, PlayStation 5 ve 55\" televizyon. Hızlı bir maç ya da uzun bir seri için ideal.",
+      "specs": [ { "k": "Konsol", "v": "PlayStation 5" }, { "k": "Ekran", "v": "55\" TV" }, { "k": "Kişi", "v": "2 kişi (+75 ₺/ek kol)" }, { "k": "Fiyat", "v": "250 ₺ / saat" } ]
+    },
+    {
+      "id": "vip", "tab": "VIP Loca", "title": "VIP Loca", "jp": "ブイアイピー", "color": "#FF2B2B", "glow": "rgba(255,43,43,.32)",
+      "size": "65\"", "screenLabel": "65 İNÇ TELEVİZYON", "ratio": 65, "wide": false,
+      "photo": "images/oda-gta.webp", "photoPos": "center 62%",
+      "desc": "Kendine ait özel bir alan. PlayStation 5 ve dev 65\" televizyonla ekibinle baş başa oyna.",
+      "specs": [ { "k": "Konsol", "v": "PlayStation 5" }, { "k": "Ekran", "v": "65\" TV" }, { "k": "Kişi", "v": "2 kişi (+75 ₺/ek kol)" }, { "k": "Fiyat", "v": "350 ₺ / saat" } ]
+    },
+    {
+      "id": "sim", "tab": "Simülasyon", "title": "Yarış simülasyonu", "jp": "シミュレーション", "color": "#FFFFFF", "glow": "rgba(255,255,255,.26)",
+      "size": "180Hz", "screenLabel": "34 İNÇ 180Hz MONİTÖR", "ratio": 50, "wide": true,
+      "photo": "images/sim-salon.webp", "photoPos": "center 50%",
+      "desc": "Moza R3 direksiyon seti, Thrustmaster H manuel vites ve 34\" 180Hz monitörle gerçek bir kokpit deneyimi.",
+      "specs": [ { "k": "Direksiyon", "v": "Moza R3" }, { "k": "Vites", "v": "Thrustmaster H" }, { "k": "Monitör", "v": "34\" 180Hz" }, { "k": "Kişi", "v": "1 kişi" }, { "k": "Fiyat", "v": "250 ₺ / saat" } ]
+    }
+  ],
+  "defaultZone": "vip",
+  "gallery": [
+    { "img": "images/sim-salon.webp", "title": "Simülasyon Kokpitleri", "caption": "Yan yana yarış, kavisli ekranlar", "size": "big", "pos": "center 55%" },
+    { "img": "images/neon-pes.webp", "title": "Geniş Oyun Alanları", "caption": "", "size": "tall", "pos": "center 40%" },
+    { "img": "images/vip-fc.webp", "title": "Geniş Oyun Alanları", "caption": "", "size": "tall", "pos": "center 60%" },
+    { "img": "images/kokpit-vites.webp", "title": "Direksiyon ve H vites", "caption": "Moza R3 + Thrustmaster TH8S", "size": "normal", "pos": "center 55%" },
+    { "img": "images/direksiyon.webp", "title": "Yarış Direksiyonu", "caption": "Tüm kontroller elinin altında", "size": "normal", "pos": "center 50%" },
+    { "img": "images/oda-gta.webp", "title": "VIP Loca", "caption": "Rahat koltuklar, büyük ekran", "size": "normal", "pos": "center 60%" },
+    { "img": "images/moza.webp", "title": "Moza R3", "caption": "Direct drive güç ünitesi", "size": "normal", "pos": "center 55%" }
+  ],
+  "reviews": {
+    "rating": "5,0",
+    "count": "28",
+    "items": [
+      { "name": "Kerim", "text": "Ortam şahane, cihazlar ve kollar yepyeni. Bizim gibi arkadaşlarınızla keyifle oyun oynamak için harika bir yer; çalışanlar da çok güler yüzlü ve ilgili. Kesinlikle tekrar geleceğiz." },
+      { "name": "Musa Y.", "text": "Gerçekten oynarken zevk aldığım yer diyebilirim. Müşterilere karşı güler yüzlü ve nazik olmaları gayet güzeldi. Her şey için teşekkür ederim." },
+      { "name": "Onurcan T.", "text": "Güzel, kaliteli, temiz mekân." }
+    ]
+  },
+  "prices": [
+    { "name": "Standart Masa", "price": "250", "detail": "1 saat · 2 kişi · PS5 + 55\" TV", "theme": "gray", "badge": "" },
+    { "name": "VIP Loca", "price": "350", "detail": "1 saat · 2 kişi · PS5 + 65\" TV", "theme": "red", "badge": "VIP" },
+    { "name": "Simülasyon", "price": "250", "detail": "1 saat · 1 kişi · Moza R3 + H vites + 34\" 180Hz", "theme": "green", "badge": "" },
+    { "name": "PS5 Kiralama", "price": "1.250", "detail": "1 gün · PS5 + 2 kol", "theme": "blue", "badge": "" }
+  ],
+  "extra": { "show": true, "title": "Ek kol", "price": "75", "unit": "/ kişi", "note": "Masa ve VIP Loca'da 3. kişiden itibaren" },
+  "menu": [
+    { "name": "Atıştırmalıklar", "jp": "おやつ", "color": "#FFC531", "items": [
+      { "name": "Kek çeşitleri", "price": "40", "icon": "kek" },
+      { "name": "Bisküvi çeşitleri", "price": "50", "icon": "biskuvi" },
+      { "name": "Eti Karam", "price": "50", "icon": "bar-kahve" },
+      { "name": "Eti Canga", "price": "50", "icon": "bar-kirmizi" },
+      { "name": "Boombastic", "price": "40", "icon": "bar-mor" },
+      { "name": "Ülker Gofret", "price": "35", "icon": "bar-mavi" },
+      { "name": "Dondurma", "price": "100", "icon": "dondurma" }
+    ]},
+    { "name": "Sıcak İçecekler", "jp": "ホット", "color": "#FF2B2B", "items": [
+      { "name": "Çay", "price": "25", "icon": "cay" },
+      { "name": "Karadut", "price": "25", "icon": "karadut" },
+      { "name": "Elma", "price": "25", "icon": "elma" },
+      { "name": "Oralet", "price": "25", "icon": "oralet" },
+      { "name": "Nescafe", "price": "35", "icon": "kupa" }
+    ]},
+    { "name": "Soğuk İçecekler", "jp": "コールド", "color": "#5B82FF", "items": [
+      { "name": "Sade soda", "price": "35", "icon": "soda-sade" },
+      { "name": "Meyveli soda", "price": "40", "icon": "soda-meyveli" },
+      { "name": "Link", "price": "40", "icon": "kutu-turuncu" },
+      { "name": "Ice Tea", "price": "70", "icon": "ice-tea" },
+      { "name": "Kola", "price": "80", "icon": "kola" },
+      { "name": "Gazoz", "price": "65", "icon": "gazoz" },
+      { "name": "Enerji içeceği", "price": "70", "icon": "enerji" },
+      { "name": "Çikolatalı süt", "price": "40", "icon": "kutu-sut" },
+      { "name": "Capri-Sun", "price": "40", "icon": "capri" }
+    ]},
+    { "name": "Yemekler", "jp": "フード", "color": "#2ECC71", "items": [
+      { "name": "Kaşarlı tost", "price": "150", "icon": "tost-kasar" },
+      { "name": "Karışık tost", "price": "180", "icon": "tost-karisik" },
+      { "name": "Pizza tost", "price": "200", "icon": "tost-pizza" },
+      { "name": "Patates tabağı", "price": "160", "icon": "patates" }
+    ]}
+  ]
+}

@@ -1,10 +1,12 @@
-# Tokyo PS Cafe
+# Tokyo PS Cafe — panelli site
 
-Çekmeköy Tokyo PS Cafe web sitesi. PS5 masa, VIP loca, yarış simülasyonu ve PS5 kiralama.
+- `public/` — site dosyaları (şablon sayfalar, görseller, varsayılan `content.json`, `/admin` paneli)
+- `functions/` — Cloudflare Pages sunucu fonksiyonları (sayfa oluşturma, giriş, kaydetme, fotoğraf yükleme)
 
-- `index.html`: sitenin kendisi
-- `images/`: logo, mekân fotoğrafları, favicon
-- `images/oyunlar/`: oyun kapakları (isimler için `BENI-OKU.txt`)
-- `KURULUM.txt`: yayınlama ve düzenleme rehberi
+Kurulum ve yeni müşteri adımları: **KURULUM.md**
 
-Instagram: [@tokyopscafe](https://www.instagram.com/tokyopscafe)
+Yerelde denemek için:
+
+```
+npx wrangler pages dev public --kv CONTENT --binding ADMIN_USER=admin --binding ADMIN_PASSWORD=deneme123
+```

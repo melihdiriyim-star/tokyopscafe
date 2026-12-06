@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yönetim Paneli</title>
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+<main id="login" class="login" hidden>
+  <form class="login-card" id="login-form" novalidate>
+    <img src="/images/tokyo-logo.webp" alt="" class="login-logo" id="login-logo">
+    <h1>Yönetim Paneli</h1>
+    <p class="muted">Sitenin fiyat, menü ve fotoğraflarını buradan düzenleyin.</p>
+    <label for="username">Kullanıcı adı</label>
+    <input id="username" name="username" autocomplete="username" required>
+    <label for="password">Şifre</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <p class="error" id="login-error" role="alert"></p>
+    <button type="submit" class="btn primary wide" id="login-btn">Giriş yap</button>
+  </form>
+</main>
+
+<div id="app" class="app" hidden>
+  <header class="topbar">
+    <div class="brand"><img src="/images/tokyo-logo.webp" alt="" id="top-logo"><span id="top-name">Yönetim Paneli</span></div>
+    <div class="top-actions">
+      <span class="status" id="status" aria-live="polite"></span>
+      <a class="btn ghost" href="/" target="_blank" rel="noopener">Siteyi gör</a>
+      <button class="btn primary" id="save-btn" type="button" disabled>Kaydet</button>
+      <button class="btn ghost" id="logout-btn" type="button">Çıkış</button>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Bölümler"></nav>
+    <section class="editor" id="editor" aria-live="polite"></section>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>
